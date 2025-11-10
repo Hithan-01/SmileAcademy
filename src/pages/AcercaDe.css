@@ -1,0 +1,66 @@
+.acerca-page {
+  min-height: 100vh;
+  background-color: white;
+  padding-top: 80px;
+}
+
+.acerca-contenido {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 3rem;
+}
+
+.acerca-title {
+  color: #4A6BC2;
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.acerca-layout {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  gap: 3rem;
+  align-items: start;
+}
+
+.acerca-imagen {
+  width: 100%;
+}
+
+.acerca-imagen img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+}
+
+.acerca-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.text-section h2 {
+  color: #4A6BC2;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.text-section p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 968px) {
+  .acerca-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .acerca-title {
+    font-size: 3rem;
+  }
+}

@@ -1,0 +1,139 @@
+.cursos-page {
+  min-height: 100vh;
+  background-color: #FAF7F0;
+  padding-top: 100px;
+}
+
+.cursos-header {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.cursos-header h1 {
+  font-size: 3rem;
+  color: #4A6BC2;
+  margin-bottom: 1rem;
+}
+
+.cursos-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.cursos-filtros {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #A7BCEE;
+  background-color: white;
+  color: #4A6BC2;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.filtro-btn:hover,
+.filtro-btn.active {
+  background-color: #4A6BC2;
+  color: white;
+}
+
+.cursos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.curso-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.curso-card:hover {
+  transform: translateY(-5px);
+}
+
+.curso-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.curso-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.curso-info {
+  padding: 1.5rem;
+}
+
+.curso-nivel {
+  background-color: #A7BCEE;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.curso-info h3 {
+  color: #4A6BC2;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.curso-info p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.curso-detalles {
+  margin: 1rem 0;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.curso-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.curso-precio {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4A6BC2;
+}
+
+.btn-inscribirse {
+  background-color: #A7BCEE;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-inscribirse:hover {
+  background-color: #4A6BC2;
+}

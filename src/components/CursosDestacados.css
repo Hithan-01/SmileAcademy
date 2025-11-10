@@ -1,0 +1,87 @@
+.cursos-destacados {
+  padding: 4rem 2rem;
+  background-color: white;
+  text-align: center;
+}
+
+.cursos-destacados h2 {
+  font-size: 2.5rem;
+  color: #4A6BC2;
+  margin-bottom: 0.5rem;
+}
+
+.cursos-destacados .subtitle {
+  color: #666;
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.cursos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+}
+
+.curso-card-mini {
+  background: transparent;
+  border-radius: 15px;
+  padding: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.curso-card-mini:hover {
+  transform: translateY(-5px);
+}
+
+.curso-card-mini img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: block;
+}
+
+.curso-card-mini h3 {
+  color: #4A6BC2;
+  margin-bottom: 0.5rem;
+}
+
+.curso-card-mini .precio {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4A6BC2;
+  margin: 1rem 0;
+}
+
+.btn-ver-mas {
+  background-color: #A7BCEE;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn-ver-mas:hover {
+  background-color: #4A6BC2;
+}
+
+.btn-todos-cursos {
+  display: inline-block;
+  background-color: #4A6BC2;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn-todos-cursos:hover {
+  background-color: #3a5ba2;
+}
