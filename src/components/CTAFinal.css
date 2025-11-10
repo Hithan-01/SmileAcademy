@@ -1,0 +1,38 @@
+.cta-final {
+  background: linear-gradient(135deg, #0a0f18 0%, #1a1f2e 100%);
+  padding: 0;
+  text-align: center;
+  color: white;
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cta-final:hover {
+  transform: scale(1.01);
+}
+
+.particle-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.cta-subtitle {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .cta-final {
+    height: 300px;
+  }
+}

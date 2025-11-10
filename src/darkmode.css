@@ -1,0 +1,111 @@
+/* Dark Mode Variables and Styles */
+
+:root {
+  --bg-primary: #FAF7F0;
+  --bg-secondary: white;
+  --bg-tertiary: #F5F1E8;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-tertiary: #888;
+  --color-primary: #4A6BC2;
+  --color-secondary: #A7BCEE;
+}
+
+body.dark-mode {
+  --bg-primary: #1a1f2e;
+  --bg-secondary: #242938;
+  --bg-tertiary: #2d3348;
+  --text-primary: #e4e4e7;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #71717a;
+  --color-primary: #8FA8E8;
+  --color-secondary: #A7BCEE;
+}
+
+/* Global dark mode styles */
+body.dark-mode {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body.dark-mode .navbar {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .hero-simple {
+  background: linear-gradient(180deg, #2d3348 0%, #1a1f2e 100%);
+}
+
+body.dark-mode .collage-gallery {
+  background-color: var(--bg-secondary);
+}
+
+body.dark-mode .sobre-nosotros {
+  background-color: var(--bg-primary);
+}
+
+body.dark-mode .cursos-destacados,
+body.dark-mode .testimonios {
+  background-color: var(--bg-secondary);
+}
+
+body.dark-mode .curso-card-mini,
+body.dark-mode .testimonio-card {
+  background-color: var(--bg-tertiary);
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode strong {
+  color: var(--color-primary);
+}
+
+body.dark-mode p,
+body.dark-mode span {
+  color: var(--text-secondary);
+}
+
+body.dark-mode .navbar-menu li a {
+  color: var(--color-primary);
+}
+
+body.dark-mode .footer {
+  background-color: #0f1419;
+}
+
+body.dark-mode .cursos-page,
+body.dark-mode .recursos-page,
+body.dark-mode .acerca-page,
+body.dark-mode .comunidad-page,
+body.dark-mode .contacto-page {
+  background-color: var(--bg-primary);
+}
+
+body.dark-mode .curso-card,
+body.dark-mode .articulo-card,
+body.dark-mode .mv-card,
+body.dark-mode .historia,
+body.dark-mode .miembro-card,
+body.dark-mode .stat-card,
+body.dark-mode .galeria-item,
+body.dark-mode .contacto-info,
+body.dark-mode .contacto-form-container {
+  background-color: var(--bg-secondary);
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .marquee-fade-left {
+  background: linear-gradient(to right, var(--bg-secondary), transparent);
+}
+
+body.dark-mode .marquee-fade-right {
+  background: linear-gradient(to left, var(--bg-secondary), transparent);
+}
