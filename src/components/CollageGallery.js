@@ -5,6 +5,30 @@ import './CollageGallery.css';
 const CollageGallery = () => {
   return (
     <section className="collage-gallery">
+      {/* Slideshow para móvil */}
+      <div className="collage-mobile">
+        <h2 className="collage-mobile-title">smile academy.</h2>
+        <div className="slideshow-container">
+          <div className="slideshow-track">
+            <img src="/image6.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image7.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image8.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image9.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image10.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image11.jpg" alt="dental" className="slideshow-img" />
+            {/* Duplicado para loop infinito */}
+            <img src="/image6.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image7.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image8.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image9.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image10.jpg" alt="dental" className="slideshow-img" />
+            <img src="/image11.jpg" alt="dental" className="slideshow-img" />
+          </div>
+        </div>
+      </div>
+      
+      {/* Parallax para desktop */}
+      <div className="collage-desktop">
       <Floating sensitivity={0.5} easingFactor={0.1}>
         {/* Imágenes más grandes alrededor del texto */}
         <FloatingElement depth={8} style={{ top: '8%', left: '10%' }}>
@@ -74,6 +98,7 @@ const CollageGallery = () => {
         }}>
           smile academy.
         </h2>
+      </div>
       </div>
     </section>
   );

@@ -16,12 +16,15 @@ const HeroSimple = () => {
             Tu fuente de conocimiento<br />
             en odontología
           </p>
+          <div className="hero-simple-image-mobile">
+            <img src="/image1.png" alt="Estudiante usando tablet con contenido de odontología" />
+          </div>
           <Link to="/recursos" className="hero-simple-btn">
             EXPLORA NUESTROS RECURSOS
           </Link>
         </div>
         
-        <div className="hero-simple-image">
+        <div className="hero-simple-image-desktop">
           <img src="/image1.png" alt="Estudiante usando tablet con contenido de odontología" />
         </div>
       </div>

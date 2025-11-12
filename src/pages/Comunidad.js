@@ -1,10 +1,21 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Search } from 'lucide-react';
 import SphereImageGrid from '../components/SphereImageGrid';
+import Footer from '../components/Footer';
 import './Comunidad.css';
 
 const Comunidad = () => {
   const [searchQuery, setSearchQuery] = useState('');
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   // Datos de imágenes de perfil de la comunidad
   const communityImages = [
@@ -41,34 +52,38 @@ const Comunidad = () => {
   ];
 
   return (
-    <div className="comunidad-page">
-      {/* Barra de búsqueda minimalista */}
-      <div className="search-bar-container">
-        <div className="search-bar">
-          <Search size={20} className="search-icon" />
-          <input
-            type="text"
-            placeholder="Buscar miembros de la comunidad..."
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="search-input"
+    <>
+      <div className="comunidad-page">
+        {/* Barra de búsqueda minimalista */}
+        <div className="search-bar-container">
+          <div className="search-bar">
+            <Search size={20} className="search-icon" />
+            <input
+              type="text"
+              placeholder="Buscar miembros de la comunidad..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="search-input"
+            />
+          </div>
+        </div>
+
+        {/* Componente de esfera 3D */}
+        <div className="sphere-container">
+          <SphereImageGrid
+            images={communityImages}
+            containerSize={isMobile ? 350 : 600}
+            sphereRadius={isMobile ? 160 : 280}
+            autoRotate={true}
+            autoRotateSpeed={0.2}
+            dragSensitivity={0.6}
+            baseImageScale={isMobile ? 0.14 : 0.10}
           />
         </div>
       </div>
-
-      {/* Componente de esfera 3D */}
-      <div className="sphere-container">
-        <SphereImageGrid
-          images={communityImages}
-          containerSize={600}
-          sphereRadius={280}
-          autoRotate={true}
-          autoRotateSpeed={0.2}
-          dragSensitivity={0.6}
-          baseImageScale={0.10}
-        />
-      </div>
-    </div>
+      
+      <Footer />
+    </>
   );
 };
 

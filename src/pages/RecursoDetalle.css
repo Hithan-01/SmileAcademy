@@ -1,0 +1,290 @@
+.recurso-detalle-page {
+  background-color: white;
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 4rem;
+}
+
+.recurso-detalle-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Encabezado con autor */
+.articulo-header {
+  margin-bottom: 2rem;
+}
+
+.autor-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.autor-avatar {
+  width: 48px;
+  height: 48px;
+  background-color: #FF6B35;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.autor-nombre {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.articulo-meta {
+  font-size: 0.85rem;
+  color: #4A6BC2;
+  margin: 0.25rem 0 0 0;
+}
+
+/* Título del artículo */
+.articulo-titulo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.2;
+}
+
+.articulo-actualizacion {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 2rem 0;
+}
+
+/* Contenido principal */
+.articulo-contenido-principal {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.articulo-contenido-principal p::first-letter {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  float: left;
+  margin-right: 0.1em;
+  color: #333;
+}
+
+/* Objetivos */
+.objetivos-section {
+  margin-bottom: 3rem;
+}
+
+.objetivos-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.objetivos-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.objetivos-lista li {
+  background-color: #2C2C2C;
+  color: white;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.objetivos-lista li strong {
+  color: #4A6BC2;
+  display: inline;
+}
+
+/* Material de estudio */
+.material-section {
+  margin-bottom: 3rem;
+}
+
+.material-section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.material-card {
+  border: 2px solid #e0e0e0;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.material-titulo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 0.75rem 0;
+}
+
+.material-subtitulo {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0 0 1.5rem 0;
+}
+
+.material-btn {
+  background-color: #4A6BC2;
+  color: white;
+  border: none;
+  padding: 0.85rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.material-btn:hover {
+  background-color: #3a5ba2;
+}
+
+/* Botones de compartir */
+.share-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.share-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background-color: #f0f0f0;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.share-btn:hover {
+  background-color: #4A6BC2;
+  color: white;
+}
+
+/* Estadísticas y like */
+.articulo-stats-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats-left {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.stats-left .stat-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.like-btn-footer {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.3s;
+}
+
+.like-btn-footer:hover {
+  color: #ff6b6b;
+}
+
+.like-btn-footer.liked {
+  color: #ff6b6b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recurso-detalle-page {
+    padding-top: 80px;
+  }
+
+  .recurso-detalle-container {
+    padding: 1.5rem;
+  }
+
+  .articulo-titulo {
+    font-size: 2rem;
+  }
+
+  .objetivos-lista li {
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .material-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .share-section {
+    justify-content: center;
+  }
+
+  .articulo-stats-footer {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .recurso-detalle-container {
+    padding: 1rem;
+  }
+
+  .articulo-titulo {
+    font-size: 1.75rem;
+  }
+
+  .objetivos-section h2,
+  .material-section h2 {
+    font-size: 1.25rem;
+  }
+
+  .objetivos-lista li {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .material-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .material-titulo {
+    font-size: 1.1rem;
+  }
+
+  .material-subtitulo {
+    font-size: 0.875rem;
+  }
+}
