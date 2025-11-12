@@ -1,10 +1,12 @@
 import React, { useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { useTheme } from '../context/ThemeContext';
 import './CTAFinal.css';
 
 const CTAFinal = () => {
   const canvasRef = useRef(null);
   const navigate = useNavigate();
+  const { darkMode } = useTheme();
   const mouse = useRef({ x: undefined, y: undefined, radius: 150 });
 
   useEffect(() => {
@@ -139,7 +141,7 @@ const CTAFinal = () => {
   };
 
   return (
-    <section className="cta-final" onClick={handleClick}>
+    <section className={`cta-final ${darkMode ? 'dark' : 'light'}`} onClick={handleClick}>
       <canvas ref={canvasRef} className="particle-canvas"></canvas>
       <p className="cta-subtitle">Haz click para explorar cursos</p>
     </section>

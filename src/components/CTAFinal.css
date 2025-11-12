@@ -1,13 +1,21 @@
 .cta-final {
-  background: linear-gradient(135deg, #0a0f18 0%, #1a1f2e 100%);
   padding: 0;
   text-align: center;
-  color: white;
   position: relative;
   height: 400px;
   overflow: hidden;
   cursor: pointer;
-  transition: transform 0.2s;
+  transition: transform 0.2s, background 0.3s ease;
+}
+
+.cta-final.dark {
+  background: linear-gradient(135deg, #0a0f18 0%, #1a1f2e 100%);
+  color: white;
+}
+
+.cta-final.light {
+  background: #FAF7F0;
+  color: #1a1f2e;
 }
 
 .cta-final:hover {
@@ -26,9 +34,16 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 1rem;
-  color: rgba(255, 255, 255, 0.7);
   margin: 0;
   pointer-events: none;
+}
+
+.cta-final.dark .cta-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.cta-final.light .cta-subtitle {
+  color: rgba(26, 31, 46, 0.7);
 }
 
 @media (max-width: 768px) {

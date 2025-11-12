@@ -43,7 +43,7 @@
 }
 
 .footer-logo {
-  height: 50px;
+  height: 120px;
   margin-bottom: 1rem;
 }
 
@@ -53,14 +53,21 @@
   gap: 0.75rem;
 }
 
-.social-links a {
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   color: #e0e0e0;
   text-decoration: none;
-  transition: color 0.3s;
+  transition: opacity 0.3s;
 }
 
-.social-links a:hover {
-  color: white;
+.social-link:hover {
+  opacity: 0.8;
+}
+
+.social-link svg {
+  flex-shrink: 0;
 }
 
 .footer-bottom {
@@ -70,6 +77,29 @@
 }
 
 .footer-bottom p {
-  margin: 0;
+  margin: 0 0 0.75rem 0;
+  color: #e0e0e0;
+}
+
+.footer-legal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-legal a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-legal a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-legal span {
   color: #e0e0e0;
 }

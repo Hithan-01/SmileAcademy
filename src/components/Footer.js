@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Instagram, Facebook, Linkedin } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
@@ -7,7 +8,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section">
-          <img src="/smile-academy-logo.png" alt="Smile Academy" className="footer-logo" />
+          <img src="/smile-academy-logo-white.png" alt="Smile Academy" className="footer-logo" />
           <p>Educación odontológica de excelencia</p>
         </div>
 
@@ -23,22 +24,37 @@ const Footer = () => {
 
         <div className="footer-section">
           <h3>Contacto</h3>
-          <p>📧 info@smileacademy.com</p>
-          <p>📞 +52 (55) 1234-5678</p>
+          <p>smile.academy.um@gmail.com</p>
+          <p>Lun - Vie: 9:00 - 12:30</p>
+          <p>Domingo: 14:00 - 17:00</p>
         </div>
 
         <div className="footer-section">
           <h3>Síguenos</h3>
           <div className="social-links">
-            <a href="#facebook">Facebook</a>
-            <a href="#instagram">Instagram</a>
-            <a href="#linkedin">LinkedIn</a>
+            <a href="https://www.instagram.com/we._.smiles?igsh=ZmgxeWszM25zcHJk" target="_blank" rel="noopener noreferrer" className="social-link">
+              <Instagram size={20} />
+              Instagram
+            </a>
+            <a href="#facebook" className="social-link">
+              <Facebook size={20} />
+              Facebook
+            </a>
+            <a href="#linkedin" className="social-link">
+              <Linkedin size={20} />
+              LinkedIn
+            </a>
           </div>
         </div>
       </div>
 
       <div className="footer-bottom">
         <p>&copy; 2024 Smile Academy. Todos los derechos reservados.</p>
+        <div className="footer-legal">
+          <Link to="/politica-privacidad">Política de Privacidad</Link>
+          <span>|</span>
+          <Link to="/terminos-condiciones">Términos y Condiciones</Link>
+        </div>
       </div>
     </footer>
   );
